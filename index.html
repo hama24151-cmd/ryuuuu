@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Hamakou! - 浜田高校へようこそ！</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@300;400;500&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500&display=swap');
+
+        body {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Kiwi Maru', serif;
+            color: #d8548c;
+            text-shadow: 2px 2px #fff;
+        }
+
+        .section-container {
+            border-radius: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 2rem;
+            margin: 2rem 0;
+            background-color: #fff;
+        }
+
+        .bg-hamakou-green { background-color: #e6f9e6; }
+        .bg-hamakou-blue { background-color: #e6f0ff; }
+        .bg-hamakou-pink { background-color: #ffe6f5; }
+        .bg-hamakou-orange { background-color: #fff0e6; }
+        .bg-hamakou-purple { background-color: #f0e6ff; }
+
+        .image-container {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 lg:p-12">
+
+    <!-- Header -->
+    <header class="text-center mb-8">
+        <h1 class="text-5xl md:text-6xl font-bold text-pink-600 mb-2">Welcome to Hamakou!</h1>
+        <p class="text-xl md:text-2xl text-gray-700">浜田高校へようこそ！</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto">
+        <!-- Section: Top Page -->
+        <section class="section-container bg-hamakou-pink text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">未来への扉を開こう！</h2>
+            <div class="image-container mx-auto max-w-lg mb-6">
+                <!-- Image of cheerful students, a smiling principal, and a watercolor illustration of cherry blossoms and the sea. -->
+                <img src="https://placehold.co/800x450/ffe4e6/d8548c?text=浜田高校へようこそ！" alt="笑顔の生徒たちと桜が舞う浜田高校の風景" class="w-full">
+            </div>
+            <p class="text-lg md:text-xl font-medium text-gray-800 mb-6">新しい自分に出会う3年間が、ここから始まる。さあ、未来への扉を開こう！</p>
+            <div class="bg-white p-6 rounded-3xl shadow-md inline-block max-w-sm mx-auto">
+                <h3 class="text-2xl font-bold text-pink-500 mb-2">校長先生からのメッセージ</h3>
+                <p class="text-gray-600 leading-relaxed">新入生の皆さん、ご入学おめでとうございます。浜田高校は、皆さんの「やってみたい！」を応援する場所です。先生や先輩たちと一緒に、充実した高校生活を送りましょう。皆さんを心から歓迎します。</p>
+            </div>
+        </section>
+
+        <!-- Section: 知ろう！浜高 -->
+        <section class="section-container bg-hamakou-green">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-center">浜高を知ろう！</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 学科紹介: 普通科 -->
+                <div class="bg-white p-6 rounded-3xl shadow-md">
+                    <h3 class="text-3xl font-bold mb-2 text-green-600">普通科</h3>
+                    <p class="text-gray-700 leading-relaxed">将来の夢をじっくり探したい人にぴったり！幅広い科目を学びながら、自分の興味や関心を見つけていくことができます。部活動や学校行事にも積極的に参加して、勉強も遊びも全力で楽しもう！</p>
+                </div>
+                <!-- 学科紹介: 理数科 -->
+                <div class="bg-white p-6 rounded-3xl shadow-md">
+                    <h3 class="text-3xl font-bold mb-2 text-blue-600">理数科</h3>
+                    <p class="text-gray-700 leading-relaxed">科学の不思議を解き明かしたい人、大集合！実験やフィールドワークを通して、科学的な思考力や探求心を磨きます。全国レベルのコンテストに参加するなど、専門的な学びを深めたい人におすすめです。</p>
+                </div>
+            </div>
+            <div class="mt-8 text-center">
+                <h3 class="text-3xl font-bold mb-4">年間行事</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="bg-hamakou-pink p-4 rounded-xl shadow-sm">4月：遠足</div>
+                    <div class="bg-hamakou-blue p-4 rounded-xl shadow-sm">7月：浜高祭（文化祭）</div>
+                    <div class="bg-hamakou-orange p-4 rounded-xl shadow-sm">9月：体育祭</div>
+                    <div class="bg-hamakou-purple p-4 rounded-xl shadow-sm">11月：修学旅行</div>
+                    <div class="bg-hamakou-green p-4 rounded-xl shadow-sm">1月：芸術鑑賞会</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: 浜高ライフの楽しみ方 -->
+        <section class="section-container bg-hamakou-blue">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-center">浜高ライフの楽しみ方</h2>
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <!-- 部活動紹介 -->
+                <div class="bg-white p-6 rounded-3xl shadow-md">
+                    <h3 class="text-3xl font-bold mb-4 text-blue-600">部活動紹介</h3>
+                    <ul class="space-y-4">
+                        <li class="p-4 bg-hamakou-orange rounded-xl shadow-inner">
+                            <h4 class="font-bold">野球部</h4>
+                            <p>甲子園目指して、日々練習！一緒に汗を流そう！</p>
+                        </li>
+                        <li class="p-4 bg-hamakou-pink rounded-xl shadow-inner">
+                            <h4 class="font-bold">吹奏楽部</h4>
+                            <p>定期演奏会に向けて、心を一つにハーモニーを奏でよう！</p>
+                        </li>
+                        <li class="p-4 bg-hamakou-green rounded-xl shadow-inner">
+                            <h4 class="font-bold">美術部</h4>
+                            <p>自分の好きなものを自由に表現！絵を描くのが好きな人、集まれ！</p>
+                        </li>
+                    </ul>
+                </div>
+                <!-- 在校生からのアドバイス -->
+                <div class="bg-white p-6 rounded-3xl shadow-md">
+                    <h3 class="text-3xl font-bold mb-4 text-pink-600">在校生からのアドバイス</h3>
+                    <div class="space-y-6">
+                        <div class="bg-hamakou-blue p-4 rounded-xl shadow-inner">
+                            <p class="font-bold">Q: 友だちってどうやって作るの？</p>
+                            <p>A: 部活や委員会に入れば、自然と共通の話題ができて仲良くなれるよ。最初は緊張するかもしれないけど、勇気を出して話しかけてみよう！</p>
+                        </div>
+                        <div class="bg-hamakou-orange p-4 rounded-xl shadow-inner">
+                            <p class="font-bold">Q: 勉強と部活の両立って大変？</p>
+                            <p>A: 計画的に時間を使うのがコツ！先生も相談に乗ってくれるから、無理せず自分のペースを見つけていけば大丈夫だよ。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: 有名人からのメッセージ -->
+        <section class="section-container bg-hamakou-purple">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-center">浜田高校出身の有名人からのメッセージ</h2>
+            <div class="bg-white p-6 rounded-3xl shadow-md text-center flex flex-col items-center">
+                <!-- Image of a professional baseball player, Suguru Wada. -->
+                <img src="https://storage.googleapis.com/gsearch_images/uploaded:image_fbc424.jpg-143fd850-306a-4f0c-ab70-f6f57cd360b5" alt="和田毅選手と浜田高校野球部員たちの集合写真" class="w-full h-auto rounded-xl mb-4">
+                <h3 class="text-3xl font-bold mb-4 text-purple-600">和田毅選手からのメッセージ</h3>
+                <p class="text-gray-700 leading-relaxed">「浜田高校へのご入学、おめでとうございます。僕は浜田高校で、野球だけでなく、人として大切なことをたくさん学びました。最高の仲間と出会い、目標に向かって努力した日々は、今の僕の土台になっています。皆さんも、勉強、部活、学校行事、どれも全力で楽しんで、自分だけの宝物を見つけてください。」</p>
+            </div>
+        </section>
+
+        <!-- Section: よくある質問 -->
+        <section class="section-container bg-hamakou-orange">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-center">よくある質問 (FAQ)</h2>
+            <div class="space-y-4">
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <p class="font-bold">Q: 制服はどんなデザインですか？</p>
+                    <p>A: ブレザーとスカート（スラックス）の組み合わせです。ホームページに写真が載っているので、そちらを参考にしてください。</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <p class="font-bold">Q: 自転車通学はできますか？</p>
+                    <p>A: 駐輪場があるので可能です。学校指定のステッカーを貼る必要があります。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
